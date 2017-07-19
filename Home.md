@@ -1,11 +1,9 @@
-# Road Map
+1. Diretrizes para anotação de entidades no DHBB
 
-0 - Diretrizes para anotação de entidades no DHBB
+1. Relatório sobre definições das categorias para o DHBB e o alinhamento com as tags semânticas do PALAVRAS
 
-A - Relatório sobre definições das categorias para o DHBB e o alinhamento com as tags semânticas do PALAVRAS
+1. Relatório sobre a identificação de NER: critérios de identificação e como lidar com entidades encaixadas
 
-B - Relatório sobre a identificação de NER: critérios de identificação e como lidar com entidades encaixadas
+1. Relatório sobre a obtenção de léxicos específicos para o domínio do DHBB
 
-C - Relatório sobre a obtenção de léxicos específicos para o domínio do DHBB
-
-D - Regras e ordens no PALAVRAS
+1. Regras e ordens no PALAVRAS
