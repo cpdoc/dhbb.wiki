@@ -9,4 +9,4 @@
 
 1. [Relatório sobre a obtenção de léxicos específicos para o domínio do DHBB](https://docs.google.com/document/d/1BudYVZczqwEF0fzj9yetr-hC4cDzvOY-rjILLSxrrYI)
 
-1. Regras e ordens no PALAVRAS
+1. [Regras e ordens no PALAVRAS](https://docs.google.com/document/d/1WhlOAdNdi4SGh7ouNjd3Cp_29LBIAFCAvm7CrI57S98)
