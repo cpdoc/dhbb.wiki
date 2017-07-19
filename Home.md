@@ -5,7 +5,7 @@
 
 1. [Relatório sobre definições das categorias para o DHBB e o alinhamento com as tags semânticas do PALAVRAS](https://docs.google.com/document/d/1EmsIrWqDmV1-U59AGqYYbWlIpnH-4TlkO95w-mSVeIc)
 
-1. [Relatório sobre a identificação de NER: critérios de identificação e como lidar com entidades encaixadas](https://docs.google.com/document/d/181y_zhZW39E2fk6jPASGGvTYEy7s2Dxl4aAPX_1qNj8)
+1. [Relatório sobre NER: critérios de identificação e como lidar com entidades encaixadas](https://docs.google.com/document/d/181y_zhZW39E2fk6jPASGGvTYEy7s2Dxl4aAPX_1qNj8)
 
 1. [Relatório sobre a obtenção de léxicos específicos para o domínio do DHBB](https://docs.google.com/document/d/1BudYVZczqwEF0fzj9yetr-hC4cDzvOY-rjILLSxrrYI)
 
