@@ -31,7 +31,7 @@ Classes:
 *************
 
 Relações: 
-* **[ident]** - usado para correferência e entre itens lexicais que querem dizer a mesma coisa ou relacionam-se de alguma forma
+* **[ident]** - usado para correferência e entre itens lexicais que querem dizer a mesma coisa 
 * **[local_nascimento]** - vincula uma pessoa ao local de seu nascimento
 * **[local_falecimento]** - vincula uma pessoa ao local de sua morte
 * **[data_nascimento]** - vincula uma pessoa à data de seu nascimento
@@ -40,6 +40,6 @@ Relações:
 * **[ocorre_em_lugar]** - liga alguma coisa (evento, organização) a um lugar
 * **[ocorre_em_contexto]** - liga um evento/formulação política a outro evento/ formulação política
 * **[vinculo_institucional]** - liga uma organização a uma pessoa
-* **[vinculo_familiar]** - liga uma pessoa à outra, não importa o grau de parentesco
+* **[vinculo_pessoal]** - liga uma pessoa à outra, por amizade ou parentesco
 * **[papel]** - liga uma pessoa (que denota um papel) a outra pessoa (indivíduo ou grupo)
 * **[participante]** - liga uma pessoa ou organização a um evento
