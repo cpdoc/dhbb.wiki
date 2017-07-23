@@ -43,3 +43,4 @@ Relações:
 * **[vinculo_pessoal]** - liga uma pessoa à outra, por amizade ou parentesco
 * **[papel]** - liga uma pessoa (que denota um papel) a outra pessoa (indivíduo ou grupo)
 * **[participante]** - liga uma pessoa ou organização a um evento
+* **[pertence_a]** - vincula um lugar a outro 
