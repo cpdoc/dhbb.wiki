@@ -40,7 +40,7 @@ Relações:
 * **[ocorre_em_lugar]** - liga alguma coisa (evento, organização) a um lugar
 * **[ocorre_em_contexto]** - liga um evento/formulação política a outro evento/ formulação política
 * **[vinculo_institucional]** - liga uma organização a uma pessoa
-* **[vinculo_pessoal]** - liga uma pessoa à outra, por amizade ou parentesco
+* **[vinculo_familiar]** - liga uma pessoa à outra, por amizade ou parentesco
 * **[papel]** - liga uma pessoa (que denota um papel) a outra pessoa (indivíduo ou grupo)
 * **[participante]** - liga uma pessoa ou organização a um evento
 * **[pertence_a]** - vincula um lugar a outro 
