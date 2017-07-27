@@ -10,6 +10,8 @@
 
 1. [Regras e ordens no PALAVRAS](https://docs.google.com/document/d/1WhlOAdNdi4SGh7ouNjd3Cp_29LBIAFCAvm7CrI57S98)
 
+ADICIONAL: ESTUDO SOBRE OS NOMES PRÓPRIOS (que tem como consequência mais embasamento para a questão junta/separa: https://pt.wikipedia.org/wiki/Onom%C3%A1stica )
+
 *************
 
 Classes: 
