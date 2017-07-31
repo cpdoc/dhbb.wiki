@@ -26,7 +26,7 @@ Classes:
     * [PRIV] - PRODUCAO_PRIVADA
     * [PRESS] - IMPRENSA
 * [TME] - TEMPO
-    * [DATA] - DATA
+    * [DAT] - DATA
     * [PER] - PERIODO
     * [DUR] - DURACAO
 
