@@ -41,11 +41,11 @@ Relações (dhbb-nlp/appos)
 	 - ...Ceilândia, *cidade-satélite de Brasília
 	 - ...seu irmão, Alberto Coelho, *presidente
 * **[&role-inv]**: has-role
-         - ...ao lado do presidente *Washington Luis
+	 - ...ao lado do presidente *Washington Luis
 * **[&loc]**: local
-         - ...no porto de Alcântara, em *Lisboa
+	 - ...no porto de Alcântara, em *Lisboa
 * **[&date]**: data
-         - ...promulgação da Nova Carta (*18/9/1946)
+	 - ...promulgação da Nova Carta (*18/9/1946)
 * **[&part]**: is-a-part
 * **[&part-inv]**: has-part
 	 - ...em Porto Seguro (*BA)
