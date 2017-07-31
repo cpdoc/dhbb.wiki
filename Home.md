@@ -35,7 +35,6 @@ Relações (dhbb-nlp/appos)
 * **[&ident]**: correferência 
 	 - ...do Partido Social Democrático (*PSD) 
 * **[&role]**:  is-a-role
-	 - ...do Partido Social Democrático (*PSD) 
 	 - ...no Rio de Janeiro, então *Distrito Federal
 	 - ...palácio de Ondina, *sede oficial do governo
 	 - ...Ceilândia, *cidade-satélite de Brasília
