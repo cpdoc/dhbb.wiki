@@ -58,7 +58,8 @@ Relações (dhbb-nlp/appos)
 * **[&vinculo-fam-inv]**: has-vinc-fam
 
 
-Relações: 
+**************
+Relações (1a versão): 
 * **[ident]** - usado para correferência e entre itens lexicais que querem dizer a mesma coisa 
 * **[local_nascimento]** - vincula uma pessoa ao local de seu nascimento
 * **[local_falecimento]** - vincula uma pessoa ao local de sua morte
