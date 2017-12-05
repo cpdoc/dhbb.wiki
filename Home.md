@@ -1,6 +1,6 @@
 1. [Léxicos no Git](https://github.com/cpdoc/dhbb/tree/master/dic) (Git)
 
-1. [Diretrizes para anotação de entidades no DHBB](https://docs.google.com/document/d/1k1_lv5nxKWb-uBc9m13eCrYc5b6p03pC2jvAYVHSiFM/edit)
+1. [Diretrizes para anotação de entidades no DHBB](https://docs.google.com/document/d/1jsVQ1nG1RHYNNqS5RkCsBje2Y-Bath5VDLWSIDJXum8/edit)
 
 1. [Relatório sobre definições das categorias para o DHBB e o alinhamento com as tags semânticas do PALAVRAS](https://docs.google.com/document/d/1EmsIrWqDmV1-U59AGqYYbWlIpnH-4TlkO95w-mSVeIc)
 
