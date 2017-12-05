@@ -31,10 +31,6 @@ Classes:
     * [DUR] - DURACAO
 
 *************
-Relações (2a versão --> dhbb-nlp/appos)
-Sendo construída aqui: https://github.com/cpdoc/dhbb-nlp/wiki, conforme avança o trabalho de revisão de apostos.
-
-**************
 Relações (1a versão): 
 * **[ident]** - usado para correferência e entre itens lexicais que querem dizer a mesma coisa 
 * **[local_nascimento]** - vincula uma pessoa ao local de seu nascimento
@@ -49,3 +45,35 @@ Relações (1a versão):
 * **[papel]** - liga uma pessoa (que denota um papel) a outra pessoa (indivíduo ou grupo)
 * **[participante]** - liga uma pessoa ou organização a um evento
 * **[tem_parte]** - relação de hiperonímia - lugar
+
+**************
+Relações (encontradas nos apostos//usamos versão em inglês): 
+* **[&ident]**: correferência 
+	 - ...do Partido Social Democrático (*PSD) 
+* **[&role]**:  is-a-role
+	 - ...no Rio de Janeiro, então *Distrito Federal
+	 - ...palácio de Ondina, *sede oficial do governo
+	 - ...Ceilândia, *cidade-satélite de Brasília
+	 - ...seu irmão, Alberto Coelho, *presidente
+* **[&role-inv]**: has-role
+	 - ...ao lado do presidente *Washington Luis
+* **[&loc]**: local
+	 - ...no porto de Alcântara, em *Lisboa
+* **[&date]**: is-a-date
+	 - ...promulgação da Nova Carta (*18/9/1946)
+* **[&date-inv]**: has-date
+* **[&part]**: is-a-part
+* **[&part-inv]**: has-part
+	 - ...em Porto Seguro (*BA)
+	 - ...em Cunha (*SP)
+* **[&vinculo-inst]**: is-an-inst
+	 - ...Vandilson Costa, do *Partido Comunista do Brasil
+* **[&vinculo-inst-inv]**: has-inst
+* **[&vinculo-fam]**: is-a-vinc-fam
+	 - ...Nilo Augusto ..., *filho de Gercino Coelho e de Eunice Coelho.
+* **[&vinculo-fam-inv]**: has-vinc-fam
+* **[&vinculo-pers]**: is-a-vinc-pers
+* **[&attrib]**: is-an-attribute
+	 - ...João Abdalla e Amélia Abdalla, *de origem árabe
+* **[&attrib-inv]**: has-an-attribute
+ 	 - ...outro momento histórico, a *visita do presidente João Batista Figueiredo
