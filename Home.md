@@ -45,10 +45,11 @@ Relações (1a versão):
 * **[vinculo_pessoal]** - liga uma pessoa à outra, por amizade ou conhecimento
 * **[papel]** - liga uma pessoa (que denota um papel) a outra pessoa (indivíduo ou grupo)
 * **[participante]** - liga uma pessoa ou organização a um evento
-* **[tem_parte]** - relação de hiperonímia - lugar
+* **[é_parte]** - relação de hiperonímia - lugar
+* **[atributo]** - liga uma característica a qualquer das entidades
 
 **************
-Relações (encontradas nos apostos//usamos versão em inglês): 
+Relações (encontradas nos apostos//modificamos o label para versão em inglês): 
 * **[&ident]**: correferência 
 	 - ...do Partido Social Democrático (*PSD) 
 * **[&role]**:  is-a-role
