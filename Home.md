@@ -41,7 +41,8 @@ Relações (1a versão):
 * **[ocorre_em_lugar]** - liga alguma coisa (evento, organização) a um lugar
 * **[ocorre_em_contexto]** - liga um evento/formulação política a outro evento/ formulação política
 * **[vinculo_institucional]** - liga uma organização a uma pessoa
-* **[vinculo_familiar]** - liga uma pessoa à outra, por amizade ou parentesco
+* **[vinculo_familiar]** - liga uma pessoa à outra, por parentesco
+* **[vinculo_pessoal]** - liga uma pessoa à outra, por amizade ou conhecimento
 * **[papel]** - liga uma pessoa (que denota um papel) a outra pessoa (indivíduo ou grupo)
 * **[participante]** - liga uma pessoa ou organização a um evento
 * **[tem_parte]** - relação de hiperonímia - lugar
