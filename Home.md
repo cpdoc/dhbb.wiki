@@ -79,3 +79,5 @@ Relações (encontradas nos apostos//modificamos o label para versão em inglês
 	 - ...João Abdalla e Amélia Abdalla, *de origem árabe
 * **[&attrib-inv]**: has-an-attribute
  	 - ...outro momento histórico, a *visita do presidente João Batista Figueiredo
+* **[&context]**: happens at
+ 	 - ...XXXVIII ministerial meeting, *of General Agreement on Tariff and Trade
